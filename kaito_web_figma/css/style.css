@@ -1,0 +1,276 @@
+body {
+    background-color: #FAC47D;
+    /* background-image: url(/web_figma/image/p0521_m.jpg); */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+
+    /* 中央寄せ追加 */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.back {
+    background-image: url("../image/p0259_m.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 30px;
+    padding: 20px;
+
+    /* 中央寄せ */
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.textbook {
+    display: block;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 24px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+h3 {
+    font-size: 16px;
+}
+
+ul {
+    line-height: 1.8;
+}
+
+li {
+    line-height: 2.5;
+}
+
+.underline {
+    text-decoration: underline;
+    white-space: nowrap;
+}
+
+.no-linebreak {
+    white-space: nowrap;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.flex + p {
+    /* flex直後のpの上マージンを小さく */
+    margin-top: 2px;
+
+    /* 下の間隔も必要に応じて調整 */
+    margin-bottom: 10px;
+
+    /* 行の高さを詰める */
+    line-height: 1.5;
+    margin-left: 10px;
+}
+
+.newline {
+    white-space: nowrap;
+    margin: 40px;
+}
+
+.text2 {
+    display: block;
+    margin: 20px auto;
+}
+
+.book-info p {
+    display: flex;
+}
+
+.book-info strong {
+    width: 100px;
+    display: inline-block;
+    text-align: center;
+}
+
+.button-group {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    margin: 40px;
+
+    /* 中央寄せ */
+    justify-content: center;
+}
+
+.buy-btn {
+    background-color: #55CF6B;
+    border: none;
+    border-radius: 40px;
+    font-size: 20px;
+    color: #ffffff;
+    padding: 10px;
+    transition: background-color 0.3s;
+}
+
+.buy-btn:hover {
+    background-color: #4CA15B;
+}
+
+.inquiry-btn {
+    background-color: #FAC47D;
+    border: none;
+    border-radius: 40px;
+    font-size: 20px;
+    color: #ffffff;
+    padding: 10px;
+    transition: background-color 0.3s;
+}
+
+footer {
+    background-color: #FBFBFB;
+}
+
+.inquiry-btn:hover {
+    background-color: #C99C62;
+}
+
+.arrow {
+    max-width: 100%;
+}
+
+.top {
+    background-color: #FBFBFB;
+    border: none;
+    font-size: 15px;
+    color: #000000;
+}
+
+.reTOP {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* reTOPの親クラス */
+.wrapper {
+    text-align: center;
+}
+
+.sns {
+    display: flex;
+    justify-content: center;
+
+    /* 画像間の隙間 */
+    gap: 40px;
+}
+
+.project {
+    text-align: right;
+}
+
+/* スクロールバーを追加 */
+#bar {
+    background-color: #00bbdd;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 10px;
+}
+
+/* アニメーション用 */
+.animation {
+    opacity: 0;
+}
+
+.reason{
+        font-size: 16px;
+    }
+
+/* デスクトップ用 */
+@media(min-width: 1024px) {
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .container {
+        display: flex;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .textbook {
+        width: 300px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    h3 {
+        font-size: 28px;
+        margin-left: 20px;
+    }
+
+    .textbook {
+        display: block;
+        margin-top: 70px;
+        margin-bottom: 70px;
+    }
+
+    ul {
+        font-size: 20px;
+    }
+
+    .back {
+        border-radius: 30px;
+        padding: 20px;
+
+        /* 中央寄せ */
+        width: 90%;
+        max-width: 1200px;
+        margin: 40px auto;
+    }
+
+
+
+    .buy-btn,
+    .inquiry-btn {
+        font-size: 20px;
+        padding: 20px 40px;
+        border-radius: 50px;
+    }
+
+    .button-group {
+        justify-content: center;
+        gap: 200px;
+    }
+
+    .sns {
+        gap: 80px;
+    }
+
+    .reason{
+        font-size: 20px;
+    }
+}
