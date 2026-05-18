@@ -17,6 +17,21 @@ main {
     align-items: center;
 }
 
+.back1 {
+    background-image: url("../image/p0259_m.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 30px;
+    padding: 20px;
+
+    /* 中央寄せ */
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
 .back {
     background-image: url("../image/p0259_m.jpg");
     background-size: cover;
@@ -31,6 +46,12 @@ main {
     max-width: 1200px;
     margin: 40px auto;
 }
+
+
+
+
+
+
 
 .textbook {
     display: block;
@@ -206,7 +227,16 @@ footer {
 @media(min-width: 1024px) {
 
     h1 {
-        font-size: 36px;
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    h3 {
+        font-size: 28px;
+        margin-left: 20px;
     }
 
     .container {
@@ -219,18 +249,7 @@ footer {
         width: 300px;
     }
 
-    h1 {
-        font-size: 40px;
-    }
-
-    h2 {
-        font-size: 32px;
-    }
-
-    h3 {
-        font-size: 28px;
-        margin-left: 20px;
-    }
+    
 
     .textbook {
         display: block;
@@ -248,7 +267,7 @@ footer {
 
         /* 中央寄せ */
         width: 90%;
-        max-width: 1200px;
+        max-width: 700px;
         margin: 40px auto;
     }
 
